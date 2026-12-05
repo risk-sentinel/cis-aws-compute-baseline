@@ -1,0 +1,7 @@
+{
+  "database": "dolt",
+  "backend": "dolt",
+  "dolt_mode": "embedded",
+  "dolt_database": "cis_aws_compute_baseline",
+  "project_id": "3c470024-7811-4edc-becb-0af9568ee04f"
+}
